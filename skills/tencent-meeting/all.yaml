@@ -1,0 +1,4 @@
+# 官方更新包 https://updatecdn.meeting.qq.com/openmeeting/meetingskill/tencent-meeting-mcp.zip
+skills:
+  - source: /home/zihim/agent-kit/local/tencent-meeting-mcp
+    skills: [tencent-meeting-mcp]
