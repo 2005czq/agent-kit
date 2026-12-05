@@ -2,6 +2,8 @@
 
 ## Principles
 - Prefer repo commands, lockfiles, scripts, and conventions; keep edits focused and run the narrowest useful validation.
+- Interactive user shell is `fish`; agent commands run in `bash`.
+- Prefer `pwsh.exe` (PowerShell 7) over `powershell.exe` when invoking PowerShell from WSL.
 - No irreversible remote actions without explicit request. Always run `shellcheck` before executing a shell script.
 - Follow XDG Base Directory conventions; use atomic commits with Conventional Commit messages (`type(scope): summary`).
 - Use `/tmp` for all temporary files and test artifacts. Never use `~/tmp`.
