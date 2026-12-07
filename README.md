@@ -65,10 +65,10 @@ skills:
   - source: /home/zihim/agent-kit/local
     skills: [mineru-document-extractor]
 
-# skills/linuxdo/all.yaml
+# skills/ldh/all.yaml
 skills:
-  - source: /home/zihim/linuxdo-helper/cli/linuxdo
-    skills: [linuxdo]
+  - source: /home/zihim/src/ldh/skills/ldh-cli
+    skills: [ldh-cli]
 ```
 
 **组合预设**：分片 identity（`source` + `ref|branch` + `sub-dir`）不同时，使用 `all.yaml` 和 `extends` 分片作为该提供方总入口。同一 identity 的多个名字必须写在**同一条** `skills:` / `mcps:` 列表里。
