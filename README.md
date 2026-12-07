@@ -62,7 +62,7 @@ skills:
 ```yaml
 # skills/mineru/all.yaml
 skills:
-  - source: /home/zihim/agent-kit/local
+  - source: /home/zihim/agent-kit/local/mineru-document-extractor
     skills: [mineru-document-extractor]
 
 # skills/ldh/all.yaml
