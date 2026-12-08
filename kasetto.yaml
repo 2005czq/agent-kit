@@ -11,3 +11,6 @@ extends:
   - ./skills/anysearch/all.yaml
   - ./skills/cloudflare/all.yaml
   - ./skills/zhihu/all.yaml
+mcps:
+  - source: /home/zihim/agent-kit
+    mcps: [godsagent-ace]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "godsagent-ace": {
+      "command": "npx",
+      "args": ["-y", "godsagent-ace"],
+      "env": {
+        "ACE_API_KEY": "${kst_godsagent_ace}"
+      }
+    }
+  }
+}
